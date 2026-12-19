@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fff5fb"><title>Amanat's World</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script defer src="config.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+  <main class="wrap">
+    <header><div class="sparkle">✦</div><p class="eyebrow">A LITTLE PLACE FULL OF MEMORIES</p><h1>Amanat’s <em>World</em></h1><p class="intro">A tiny corner for thoughtful notes, special days, and beautiful memories.</p></header>
+    <section class="panel" id="welcome"><div class="heart">♡</div><h2>Made with care</h2><p>Some moments deserve their own little place.</p><p class="muted">New surprises and messages will appear here when they’re published.</p></section>
+    <section id="entries" class="entries" aria-live="polite"></section>
+    <section class="admin panel">
+      <h2>Owner’s corner</h2><p class="muted">Sign in to manage published notes.</p>
+      <form id="login-form"><label>Email<input id="email" type="email" autocomplete="username" required placeholder="Your account email"></label><label>Password<input id="password" type="password" autocomplete="current-password" required placeholder="Your password"></label><button type="submit">Sign in</button></form>
+      <p id="status" class="status" role="status"></p>
+      <div id="editor" hidden><h3>Add a note</h3><form id="note-form"><label>Title<input id="note-title" required maxlength="100" placeholder="A special note"></label><label>Message<textarea id="note-body" required rows="5" placeholder="Write your message..."></textarea></label><label class="check"><input id="published" type="checkbox"> Publish this note</label><button type="submit">Save note</button></form><button id="logout" class="secondary" type="button">Sign out</button></div>
+    </section>
+    <footer>Made of little moments ✧</footer>
+  </main>
+</body></html>
